@@ -1,0 +1,20 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "steam"
+	group: ""
+	id: "767CBC5C31180E53"
+	order_index: 1
+	quest_links: [ ]
+	quests: [{
+		id: "07A763E46EA18959"
+		tasks: [{
+			id: "61A26A92955BA827"
+			item: "gtceu:nexus_steel_ingot"
+			type: "item"
+		}]
+		x: 0.0d
+		y: -6.0d
+	}]
+	title: "Steam"
+}

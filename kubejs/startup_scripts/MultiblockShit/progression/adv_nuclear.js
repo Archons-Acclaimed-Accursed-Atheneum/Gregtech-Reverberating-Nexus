@@ -1,0 +1,31 @@
+GTCEuStartupEvents.registry("gtceu:recipe_type", event => {
+    event.create('decay_chamber')
+        .category('ree')
+        .setMaxIOSize(1, 0, 2, 2)
+        .setSlotOverlay(true, false, GuiTextures.VIAL_OVERLAY_1)
+        .setSlotOverlay(true, true, GuiTextures.VIAL_OVERLAY_2)
+        .setProgressBar(GuiTextures.PROGRESS_BAR_GAS_COLLECTOR, FillDirection.LEFT_TO_RIGHT)
+        .setSound(GTSoundEntries.FURNACE)
+})
+GTCEuStartupEvents.registry('gtceu:machine', event => {
+
+    event.create('decay_chamber', 'multiblock')
+        .rotationState(RotationState.NON_Y_AXIS)
+        .recipeTypes(GTRecipeTypes.get('decay_chamber'))
+        .appearanceBlock(() => Block.getBlock("kubejs:leaded_concrete"))
+        .pattern(definition => FactoryBlockPattern.start()
+    .aisle("abbbbba", "abbbbba", "abbbbba", "abbbbba", "abbbbba", "aaaaaaa")
+    .aisle("abbbbba", "bbaaabb", "bbaaabb", "bbaaabb", "abbbbba", "aabbbaa")
+    .aisle("abbbbba", "bbaaabb", "caaaaac", "bbaaabb", "abbabba", "aabdbaa")
+    .aisle("abbbbba", "bbaaabb", "bbaaabb", "bbaaabb", "abbbbba", "aabbbaa")
+    .aisle("abbbbba", "abbbbba", "abbxbba", "abbbbba", "abbbbba", "aaaaaaa")
+
+    .where("a", Predicates.any())
+    .where("b", Predicates.blocks("kubejs:leaded_concrete"))
+    .where("c", Predicates.blocks("gtceu:steel_pipe_casing"))
+    .where("d", Predicates.blocks("kubejs:obsidian_glass"))
+    .where("x", Predicates.controller(Predicates.blocks(definition.get())))
+    .build())
+    .workableCasingModel('kubejs:block/leaded_concrete',
+            'gtceu:block/multiblock/implosion_compressor')
+})

@@ -1,0 +1,172 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "faq"
+	group: ""
+	id: "4D2152BEB6540CA7"
+	images: [{
+		height: 8.0d
+		image: "gtceu:textures/gui/packicon.png"
+		rotation: 0.0d
+		width: 8.0d
+		x: 0.0d
+		y: -5.0d
+	}]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["084A5B4889E9B054"]
+			description: ["{image:minecraft:textures/images/mana_plasm.png width:230 height:90 align:center}"]
+			hide_until_deps_complete: true
+			id: "306928B5B6E7792F"
+			subtitle: "Plant some flowers on Potted Soil and extract it that way :D"
+			tasks: [{
+				id: "72A23BAD65A34C50"
+				title: "How do i get mana plasma?"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"084A5B4889E9B054"
+				"6B0863CF6A940B3F"
+				"74533235A53DD65B"
+				"306928B5B6E7792F"
+				"5EF8F50656807598"
+			]
+			hide_until_deps_complete: true
+			id: "4FFBC48C27F5D2A7"
+			invisible_until_tasks: 5
+			min_required_dependencies: 5
+			optional: true
+			rewards: [
+				{
+					id: "6436891F8C28B17F"
+					item: {
+						Count: 1
+						id: "gtceu:blue_steel_pickaxe"
+						tag: {
+							Damage: 0
+							DisallowContainerItem: 0b
+							GT.Behaviours: {
+								TorchPlacing: 1b
+							}
+							GT.Tool: {
+								DefaultEnchantments: [ ]
+								HarvestLevel: 3
+								MaxDamage: 1023
+								ToolSpeed: 19.0f
+							}
+							HideFlags: 2
+							Unbreakable: 1
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "149269442AE9CCA1"
+					item: {
+						Count: 1
+						id: "gtceu:prospector.hv"
+						tag: {
+							Charge: 1600000L
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "127CCF07B1A9B155"
+					item: {
+						Count: 1
+						id: "sophisticatedbackpacks:iron_backpack"
+						tag: {
+							inventorySlots: 54
+							upgradeSlots: 2
+						}
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "4D47B85B6AF3A36A"
+				title: "peekaboo :O"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: -5.0d
+		}
+		{
+			id: "084A5B4889E9B054"
+			rewards: [{
+				id: "26F330DAA6A01674"
+				item: "apotheotic_additions:mythicapple"
+				type: "item"
+			}]
+			subtitle: "The only pack both sane and insane at once! Now comes with Particle Accelerators, moar nuclear power, a bunch of other shit and most importantly.... it fixes early game bugs that made it impossible to progress"
+			tasks: [{
+				id: "458B3D41EBB0ABB5"
+				title: "Welcome to Gregtech: Reverberating Nexus"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["084A5B4889E9B054"]
+			hide_until_deps_complete: true
+			id: "6B0863CF6A940B3F"
+			rewards: [{
+				id: "767C78B0A6E76409"
+				item: "rusticdelight:coffee_cookie"
+				type: "item"
+			}]
+			subtitle: "Go to the root folder of the modpack and on Linux, open packmode-switch.sh, then choose E. on Windows, open the bat file and do the same"
+			tasks: [{
+				id: "2F458E16F4E07114"
+				title: "This pack has a easy mode!"
+				type: "checkmark"
+			}]
+			x: -2.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["6B0863CF6A940B3F"]
+			id: "74533235A53DD65B"
+			rewards: [{
+				id: "1963AA78F6B790E0"
+				item: "minecraft:torch"
+				type: "item"
+			}]
+			subtitle: "To build the portal to the Undergarden, you have to build a nether portal out of stone bricks. but thats no nether portal, but something scientists call a Undergarden Portal"
+			tasks: [{
+				id: "408C35A660E7BFB9"
+				title: "how Undargaern portel"
+				type: "checkmark"
+			}]
+			x: -2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["084A5B4889E9B054"]
+			hide_until_deps_complete: true
+			id: "5EF8F50656807598"
+			rewards: [{
+				id: "7ADD10288BB2380C"
+				item: "rusticdelight:syrup_cookie"
+				type: "item"
+			}]
+			subtitle: "don't fall for me ewil plan >:3"
+			tasks: [{
+				id: "7221354CA94A24C9"
+				type: "checkmark"
+			}]
+			title: "Haf a cookie :3"
+			x: 2.0d
+			y: 0.0d
+		}
+	]
+	title: "FAQ"
+}
